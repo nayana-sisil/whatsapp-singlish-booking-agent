@@ -1,0 +1,76 @@
+{
+  "business": {
+    "name": "Smile Colombo Dental & Aesthetic Clinic",
+    "type": "Dental and aesthetic clinic",
+    "address": "No. 45, Duplication Road (R. A. De Mel Mawatha), Colombo 03",
+    "landmark": "Two buildings past Liberty Plaza, towards Kollupitiya junction. Look for the blue Smile Colombo board.",
+    "phone": "+94 11 234 5678",
+    "whatsapp": "+94 77 123 4567",
+    "email": "hello@smilecolombo.lk",
+    "google_maps": "https://maps.google.com/?q=Duplication+Road+Colombo+03",
+    "languages_spoken": ["English", "Sinhala", "Tamil"]
+  },
+  "booking": {
+    "slot_minutes": 30,
+    "min_notice_minutes": 60,
+    "working_hours": {
+      "monday": {"open": "09:00", "close": "19:00"},
+      "tuesday": {"open": "09:00", "close": "19:00"},
+      "wednesday": {"open": "09:00", "close": "19:00"},
+      "thursday": {"open": "09:00", "close": "19:00"},
+      "friday": {"open": "09:00", "close": "19:00"},
+      "saturday": {"open": "09:00", "close": "15:00"},
+      "sunday": null
+    },
+    "closed_dates": ["2026-12-25", "2027-01-01"]
+  },
+  "opening_hours": {
+    "weekdays": "Monday to Friday, 9.00 AM - 7.00 PM",
+    "saturday": "Saturday, 9.00 AM - 3.00 PM",
+    "sunday": "Closed on Sundays",
+    "poya_days": "Closed on Poya days and public holidays",
+    "emergencies": "For dental emergencies after hours, call +94 77 123 4567. Dr. Nirmala Perera is on call."
+  },
+  "services": [
+    {"name": "Dental Consultation & Check-up", "price_lkr": "2,500", "duration_minutes": 30, "notes": "Includes oral examination and treatment plan. Fee is waived if treatment starts on the same day."},
+    {"name": "Scaling & Polishing (Teeth Cleaning)", "price_lkr": "6,500", "duration_minutes": 30, "notes": "Recommended every 6 months."},
+    {"name": "Tooth-Coloured Filling", "price_lkr": "7,500 - 12,000 per tooth", "duration_minutes": 60, "notes": "Price depends on the size of the cavity."},
+    {"name": "Root Canal Treatment", "price_lkr": "35,000 - 55,000 per tooth", "duration_minutes": 60, "notes": "Usually 2-3 visits. Crown charged separately."},
+    {"name": "Tooth Extraction", "price_lkr": "5,000 - 8,000", "duration_minutes": 30, "notes": "Wisdom tooth surgical extraction is LKR 18,000 - 30,000 and takes 60 minutes."},
+    {"name": "Teeth Whitening (In-clinic)", "price_lkr": "45,000", "duration_minutes": 60, "notes": "Single session, results visible immediately."},
+    {"name": "Braces Consultation", "price_lkr": "3,000", "duration_minutes": 30, "notes": "Metal braces from LKR 250,000; clear aligners from LKR 450,000. Instalment plans available."},
+    {"name": "Kids Dental Check-up (under 12)", "price_lkr": "2,000", "duration_minutes": 30, "notes": "Includes fluoride application."},
+    {"name": "HydraFacial", "price_lkr": "18,000", "duration_minutes": 60, "notes": "Aesthetic service by Dr. Shalini Fernando."},
+    {"name": "Anti-wrinkle Injections (Botox)", "price_lkr": "From 35,000", "duration_minutes": 30, "notes": "Consultation required before the first treatment."},
+    {"name": "Chemical Peel", "price_lkr": "12,000", "duration_minutes": 30, "notes": "Avoid direct sun for 48 hours after treatment."}
+  ],
+  "staff": [
+    {"name": "Dr. Nirmala Perera", "role": "Senior Dental Surgeon (BDS, MS)", "available": "Monday to Friday, 9.00 AM - 5.00 PM"},
+    {"name": "Dr. Kasun Jayawardena", "role": "Orthodontist (BDS, MSc Ortho)", "available": "Tuesday and Thursday 2.00 PM - 7.00 PM, Saturday 9.00 AM - 3.00 PM"},
+    {"name": "Dr. Shalini Fernando", "role": "Aesthetic Physician (MBBS, Dip. Aesthetic Medicine)", "available": "Wednesday and Friday 10.00 AM - 7.00 PM, Saturday 9.00 AM - 1.00 PM"}
+  ],
+  "location_and_parking": {
+    "parking": "Free parking for 6 cars behind the building (enter from the lane on the left). Paid street parking is available on Duplication Road.",
+    "public_transport": "Bus routes 100 and 101 stop at Kollupitiya junction, a 3-minute walk. PickMe and Uber drop-off at the main entrance.",
+    "accessibility": "Ground-floor clinic with wheelchair access."
+  },
+  "payments": {
+    "methods": ["Cash", "Visa / Mastercard / Amex", "LankaQR", "Bank transfer"],
+    "insurance": "We accept Ceylinco, AIA and Allianz health cards for dental treatment. Please bring your insurance card.",
+    "instalments": "0% instalment plans for braces and treatments above LKR 100,000 with selected bank credit cards."
+  },
+  "faqs": [
+    {"question": "Is the consultation fee refundable?", "answer": "The LKR 2,500 consultation fee is waived if you start treatment on the same day."},
+    {"question": "Are you open on Poya days?", "answer": "No. The clinic is closed on all Poya days and public holidays."},
+    {"question": "Do you treat children?", "answer": "Yes. Kids check-ups (under 12) are LKR 2,000 and include fluoride application. Children under 16 must come with a parent or guardian."},
+    {"question": "Does teeth whitening hurt?", "answer": "Most patients feel little or no discomfort. Some feel mild sensitivity for 24-48 hours."},
+    {"question": "Can I pay in instalments?", "answer": "Yes. 0% instalment plans are available for braces and treatments above LKR 100,000 with selected bank credit cards."},
+    {"question": "Do I need an appointment?", "answer": "Appointments are recommended. Walk-ins are seen only if a slot is free."}
+  ],
+  "policies": {
+    "arrival": "Please arrive 10 minutes early for your first visit.",
+    "cancellation": "Please cancel or reschedule at least 3 hours before your appointment.",
+    "late_arrival": "If you are more than 15 minutes late, we may need to reschedule.",
+    "children": "Children under 16 must be accompanied by a parent or guardian."
+  }
+}

@@ -1,0 +1,34 @@
+services:
+  - type: web
+    name: whatsapp-singlish-booking-agent
+    runtime: docker
+    plan: free
+    # Closest Render region to Sri Lanka.
+    region: singapore
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - key: LLM_PROVIDER
+        value: google
+      - key: GEMINI_MODEL
+        value: gemini-3.5-flash-lite
+      - key: GOOGLE_API_KEY
+        sync: false
+      - key: ADMIN_PASSWORD
+        sync: false
+      - key: BRAND_NAME
+        value: Katha AI
+      # Optional: leave empty to use the built-in demo calendar.
+      - key: GOOGLE_CREDENTIALS_JSON
+        sync: false
+      - key: GOOGLE_CALENDAR_ID
+        sync: false
+      # Optional: only for real WhatsApp traffic.
+      - key: WHATSAPP_ACCESS_TOKEN
+        sync: false
+      - key: WHATSAPP_PHONE_NUMBER_ID
+        sync: false
+      - key: WHATSAPP_VERIFY_TOKEN
+        sync: false
+      - key: WHATSAPP_APP_SECRET
+        sync: false
